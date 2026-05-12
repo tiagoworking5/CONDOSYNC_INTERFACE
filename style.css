@@ -1,0 +1,342 @@
+/* =========================================
+   RESET
+========================================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   BODY
+========================================= */
+
+body{
+    width: 100%;
+    min-height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+    linear-gradient(rgba(5, 10, 25, 0.88),
+    rgba(5, 10, 25, 0.92)),
+
+    url("img/background-condosync.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    overflow-x: hidden;
+
+    color: white;
+}
+
+/* =========================================
+   CONTAINER PRINCIPAL
+========================================= */
+
+.login-container{
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    position: relative;
+
+    padding: 30px;
+}
+
+/* =========================================
+   EFEITO FUNDO
+========================================= */
+
+.background-overlay{
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    top: 0;
+    left: 0;
+
+    background:
+    radial-gradient(circle at top left,
+    rgba(0, 119, 255, 0.20),
+    transparent 40%),
+
+    radial-gradient(circle at bottom right,
+    rgba(0, 119, 255, 0.15),
+    transparent 40%);
+
+    z-index: 1;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.login-header{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    position: relative;
+    z-index: 2;
+}
+
+.logo{
+    width: 280px;
+    object-fit: contain;
+}
+
+/* =========================================
+   CARD LOGIN
+========================================= */
+
+.login-card{
+    width: 100%;
+    max-width: 450px;
+
+    padding: 45px;
+
+    border-radius: 25px;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,0.45);
+
+    position: relative;
+    z-index: 2;
+}
+
+.login-card h1{
+    font-size: 38px;
+    margin-bottom: 10px;
+
+    text-align: center;
+}
+
+.login-card p{
+    text-align: center;
+
+    color: #cfcfcf;
+
+    margin-bottom: 35px;
+
+    font-size: 16px;
+}
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.input-group{
+    margin-bottom: 25px;
+}
+
+.input-group label{
+    display: block;
+
+    margin-bottom: 10px;
+
+    font-size: 15px;
+
+    color: #d8d8d8;
+}
+
+.input-icon{
+    width: 100%;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+
+    border-radius: 14px;
+
+    background: rgba(255,255,255,0.06);
+
+    border: 1px solid rgba(255,255,255,0.10);
+
+    padding: 0 18px;
+
+    transition: 0.3s;
+}
+
+.input-icon:focus-within{
+    border: 1px solid #1f7cff;
+
+    box-shadow:
+    0 0 12px rgba(31,124,255,0.5);
+}
+
+.input-icon i{
+    color: #1f7cff;
+
+    margin-right: 12px;
+
+    font-size: 18px;
+}
+
+.input-icon input{
+    width: 100%;
+    height: 100%;
+
+    background: transparent;
+
+    border: none;
+    outline: none;
+
+    color: white;
+
+    font-size: 15px;
+}
+
+.input-icon input::placeholder{
+    color: #a8a8a8;
+}
+
+/* =========================================
+   BOTÃO
+========================================= */
+
+.btn-login{
+    width: 100%;
+    height: 58px;
+
+    border: none;
+    border-radius: 14px;
+
+    background: linear-gradient(
+    135deg,
+    #005eff,
+    #1f7cff);
+
+    color: white;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    margin-top: 10px;
+}
+
+.btn-login:hover{
+    transform: translateY(-3px);
+
+    box-shadow:
+    0 10px 20px rgba(0,94,255,0.35);
+}
+
+/* =========================================
+   LINKS
+========================================= */
+
+.login-links{
+    margin-top: 22px;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.login-links a{
+    text-decoration: none;
+
+    color: #c9c9c9;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.login-links a:hover{
+    color: #1f7cff;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.login-footer{
+    position: relative;
+    z-index: 2;
+
+    text-align: center;
+
+    margin-top: 40px;
+}
+
+.social-icons{
+    margin-bottom: 15px;
+}
+
+.social-icons a{
+    width: 45px;
+    height: 45px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 8px;
+
+    border-radius: 50%;
+
+    text-decoration: none;
+
+    background: rgba(255,255,255,0.08);
+
+    border: 1px solid rgba(255,255,255,0.10);
+
+    color: white;
+
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+.social-icons a:hover{
+    background: #1f7cff;
+
+    transform: translateY(-4px);
+}
+
+.login-footer p{
+    color: #cfcfcf;
+
+    font-size: 14px;
+
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   RESPONSIVO
+========================================= */
+
+@media(max-width: 768px){
+
+    .login-card{
+        padding: 35px 25px;
+    }
+
+    .logo{
+        width: 220px;
+    }
+
+    .login-card h1{
+        font-size: 30px;
+    }
+
+}

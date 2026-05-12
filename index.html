@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CondoSync - Login</title>
+
+    <!-- CSS Global -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Container Principal -->
+    <div class="login-container">
+
+        <!-- Fundo -->
+        <div class="background-overlay"></div>
+
+        <!-- Logo -->
+        <header class="login-header">
+            <img src="img/lgg.png" alt="Logo CondoSync" class="logo">
+        </header>
+
+        <!-- Card Login -->
+        <main class="login-card">
+
+            <h1>Bem-vindo</h1>
+            <p>Acesse o sistema CondoSync</p>
+
+            <!-- Formulário -->
+            <form>
+
+                <!-- Campo Email -->
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+
+                    <div class="input-icon">
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input 
+                            type="email"
+                            id="email"
+                            placeholder="Digite seu e-mail"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- Campo Senha -->
+                <div class="input-group">
+                    <label for="senha">Senha</label>
+
+                    <div class="input-icon">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input 
+                            type="password"
+                            id="senha"
+                            placeholder="Digite sua senha"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- Botão -->
+                <button type="submit" class="btn-login">
+                    Entrar
+                </button>
+
+                <!-- Links -->
+                <div class="login-links">
+
+                    <a href="#">
+                        Esqueci minha senha
+                    </a>
+
+                    <a href="#">
+                        Criar conta
+                    </a>
+
+                </div>
+
+            </form>
+
+        </main>
+
+        <!-- Rodapé -->
+        <footer class="login-footer">
+
+            <div class="social-icons">
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+
+            </div>
+
+            <p>CondoSync • condomínio & sintonia</p>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>
